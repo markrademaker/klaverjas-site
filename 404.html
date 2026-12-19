@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>De Klaverjas Club</title>
+<link rel="stylesheet" href="/klaverjas-site/style.css">
+</head>
+<body>
+<main>
+<header><a href="/klaverjas-site/">♣ De Klaverjas Club</a></header>
+<h1 id="kop">Pagina niet gevonden</h1>
+<p id="tekst">Deze pagina bestaat niet. Ga naar de <a href="/klaverjas-site/">startpagina</a>.</p>
+<nav><a href="/klaverjas-site/privacy/">Privacybeleid</a><a href="/klaverjas-site/terms/">Voorwaarden</a><a href="/klaverjas-site/support/">Support</a></nav>
+</main>
+<script>
+// Invitation links from the app look like /klaverjas-site/invite/<code>.
+if (/\/invite(\/|$)/.test(location.pathname)) {
+  document.title = "Uitnodiging – De Klaverjas Club";
+  document.getElementById("kop").textContent = "Je bent uitgenodigd om te klaverjassen";
+  document.getElementById("tekst").innerHTML =
+    'Installeer <a href="https://apps.apple.com/app/id6800229252">De Klaverjas Club</a> uit de App Store en speel mee.';
+}
+</script>
+</body>
+</html>
